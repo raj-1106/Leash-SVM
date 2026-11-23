@@ -1,0 +1,10 @@
+{
+  "release_tag": "v0.1.0",
+  "commit": "7f0c19e771ecb8591e706adec265e85b16386b3d",
+  "build_image": "solanafoundation/solana-verifiable-build@sha256:f71be5ca7620b7e40933b7f1294fa44e01d08c1fc5ba1f375a2478f5a01580d3",
+  "network": "devnet",
+  "program_id": "kyj7w2pZ17uYoBjDcVuezdzdUx5sjXCAcqn9VXSkw91",
+  "program_hash": "5aea289d3ca68187c086a2c3c47bd0a0f66a1ab4b1467cb885f42c2687fb146e",
+  "upgrade_authority": "4DfDxGiUmUB6eTSgXPRmd5ewZbJxVZeX4LcX1gsbCCZA",
+  "deploy_tx": "4WAVFqaQLHPbFbWTmkE8d6u1FQaqAvCgWyJFLNLjetKcZ1nyqrw7GtsZ6ZLArPRYdkzqh2czeNWD753etqSdM59p"
+}
