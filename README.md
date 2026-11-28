@@ -43,8 +43,6 @@ docs/             requirements, architecture, spec, threat model, test plan, rel
 release.json     published program hash and deploy details for the current release
 ```
 
-The `app/` directory is empty.
-
 ## Requirements
 
 - Rust 1.89.0 (pinned in `rust-toolchain.toml`)
