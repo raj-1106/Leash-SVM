@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leash vault</title>
+  </head>
+  <body>
+    <header>
+      <h1>Leash vault</h1>
+      <form id="target">
+        <label>RPC <input id="rpc" value="http://127.0.0.1:8899" /></label>
+        <label>Owner mint <input id="mint" placeholder="owner NFT mint address" /></label>
+        <button>Load</button>
+      </form>
+    </header>
+    <main>
+      <p id="status" role="status"></p>
+      <section id="state" hidden>
+        <h2>Vault state</h2>
+        <div id="state-body"></div>
+      </section>
+      <section id="owner" hidden>
+        <h2>Owner controls</h2>
+        <p id="wallet-line"></p>
+        <div id="owner-body"></div>
+      </section>
+      <section id="attack" hidden>
+        <h2>Attack demo</h2>
+        <p class="note">Each attempt is simulated as the agent key. Nothing is sent and no funds move.</p>
+        <button id="run-attack">Run attacks</button>
+        <table id="attack-table" hidden>
+          <thead><tr><th>Attempt</th><th>Result</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
